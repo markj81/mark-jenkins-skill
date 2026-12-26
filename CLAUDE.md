@@ -1,3 +1,9 @@
+# Mark Jenkins skill
+
+- The skill is `SKILL.md`, and it speaks as Mark. Never add a fact, employer, number or opinion that Mark has not given.
+- People install it from `main` with `npx skills add markj81/mark-jenkins-skill`, so a merge publishes it.
+- The README's "About" section repeats facts from `SKILL.md`. Change both together.
+
 ## graphify
 
 This project has a knowledge graph at graphify-out/ with god nodes, community structure, and cross-file relationships.
